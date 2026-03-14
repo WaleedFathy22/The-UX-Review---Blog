@@ -309,7 +309,7 @@ nav .nav-btn:hover {
   border: 2px solid black;
   box-shadow: var(--box-shadow);
   background-color: var(--text-red);
-  right: -20px;
+  right: -10px;
   top: -20px;
   rotate: 10deg;
   color: white;
