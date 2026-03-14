@@ -1254,6 +1254,11 @@ nav .nav-btn:hover {
 
 /* ===================================================[ Media Query ]=========================================== */
 @media screen and (min-width: 640px) {
+
+  .home .home-image::after {
+    font-size: 18px;
+    right: -20px;
+  }
   .home .btn-home .outter-box1,
   .home .btn-home .outter-box2 {
     height: 62px;
